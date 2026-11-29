@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Joshua Tree Retreat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="top-row">
+      <div class="wordmark">joshua tree <span>&rsquo;26</span></div>
+      <div class="mono" style="font-size:.72rem; color:var(--text-muted);">9/18&ndash;9/24</div>
+    </div>
+    <nav class="chips" aria-label="Section navigation">
+      <a href="index.html">&larr; All trips</a>
+      <a href="#you">You</a>
+      <a href="#stay">Stay</a>
+      <a href="#rooms">Rooms</a>
+      <a href="#travel">Cars</a>
+      <a href="#meals">Meals</a>
+      <a href="#itinerary">Itinerary</a>
+      <a href="#links">Links</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <svg class="hero-art" viewBox="0 0 640 260" role="img" aria-label="Desert horizon at dusk with Joshua trees">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--accent-ink)"/>
+            <stop offset="55%" stop-color="var(--accent)"/>
+            <stop offset="100%" stop-color="var(--surface-2)"/>
+          </linearGradient>
+        </defs>
+        <rect width="640" height="260" fill="url(#sky)"/>
+        <circle cx="500" cy="90" r="46" fill="var(--bg)" opacity="0.85"/>
+        <path d="M0 210 L60 180 L130 200 L210 175 L300 205 L390 182 L470 202 L560 178 L640 200 L640 260 L0 260 Z" fill="var(--surface-2)" opacity="0.9"/>
+        <path d="M0 235 L90 220 L180 238 L260 218 L350 240 L450 220 L540 238 L640 222 L640 260 L0 260 Z" fill="var(--bg)"/>
+        <!-- joshua trees -->
+        <g fill="var(--text)">
+          <g transform="translate(90,150)">
+            <rect x="-4" y="0" width="8" height="70" rx="3"/>
+            <rect x="-30" y="10" width="8" height="34" rx="3" transform="rotate(-35 -30 10)"/>
+            <rect x="22" y="18" width="8" height="30" rx="3" transform="rotate(35 22 18)"/>
+            <circle cx="0" cy="0" r="10"/>
+            <circle cx="-32" cy="6" r="7"/>
+            <circle cx="24" cy="14" r="7"/>
+          </g>
+          <g transform="translate(230,168) scale(0.8)">
+            <rect x="-4" y="0" width="8" height="70" rx="3"/>
+            <rect x="-28" y="14" width="8" height="30" rx="3" transform="rotate(-30 -28 14)"/>
+            <rect x="26" y="8" width="8" height="34" rx="3" transform="rotate(38 26 8)"/>
+            <circle cx="0" cy="0" r="10"/>
+            <circle cx="-30" cy="10" r="7"/>
+            <circle cx="28" cy="4" r="7"/>
+          </g>
+          <g transform="translate(540,160) scale(0.9)">
+            <rect x="-4" y="0" width="8" height="70" rx="3"/>
+            <rect x="-26" y="12" width="8" height="28" rx="3" transform="rotate(-32 -26 12)"/>
+            <rect x="24" y="16" width="8" height="30" rx="3" transform="rotate(34 24 16)"/>
+            <circle cx="0" cy="0" r="10"/>
+            <circle cx="-28" cy="8" r="7"/>
+            <circle cx="26" cy="12" r="7"/>
+          </g>
+        </g>
+      </svg>
+
+      <div class="eyebrow">Remote work retreat</div>
+      <h1>Joshua Tree</h1>
+      <p class="hero-meta"><span>Sept 18&ndash;24, 2026</span><span>13 guests</span></p>
+    </section>
+
+    <section id="you">
+      <div class="section-head"><h2>Who are you?</h2><span class="tag">start here</span></div>
+      <p class="lede">Pick your name and this page highlights what's yours &mdash; your room, and what's on file for your trip.</p>
+      <div class="name-grid" id="nameGrid"></div>
+      <p class="whoami-hint" id="whoamiHint">Tap your name above.</p>
+      <div class="you-panel" id="youPanel" hidden></div>
+    </section>
+
+    <section id="stay">
+      <div class="section-head"><h2>Where we're staying</h2><span class="tag">stay</span></div>
+      <div class="plaque">
+        <p class="lede" style="margin-bottom:0;">One house, twelve people on the booking. See the room breakdown below for who's sleeping where.</p>
+        <p class="stay-address mono">60277 Pueblo Trail<br>Joshua Tree, CA 92252</p>
+        <div class="you-facts">
+          <span class="you-fact"><b>Check-in:</b> after 4pm</span>
+          <span class="you-fact"><b>Checkout:</b> before 10am</span>
+        </div>
+        <p class="stay-wifi mono" style="margin-top:10px;"><b>WiFi:</b> Villa Solara</p>
+        <p class="stay-wifi mono"><b>Password:</b> Desertstars60277</p>
+        <p class="stay-wifi mono"><b>Access code:</b> TBD</p>
+        <div class="stay-links">
+          <a class="btn" href="https://www.airbnb.com/rooms/1665383794764971406" target="_blank" rel="noopener">Open the Airbnb listing</a>
+          <a class="btn ghost" href="https://maps.google.com/?q=60277+Pueblo+Trail,+Joshua+Tree,+CA+92252" target="_blank" rel="noopener">Open in Maps</a>
+        </div>
+      </div>
+
+      <div class="warn-box">
+        <div class="warn-label">Caution &mdash; House Rules</div>
+        <div class="warn-item"><b>Quiet hours: 10:00pm&ndash;8:00am.</b> No amplified music, noisy gatherings, or loud activity during those hours. Sound carries far in the desert, so mind outdoor noise too.</div>
+        <div class="warn-item"><b>Parking:</b> all vehicles must stay on the driveway and off the street.</div>
+        <div class="warn-fine">Either one can mean a fine of <b>$1,000&ndash;$5,000</b>.</div>
+      </div>
+    </section>
+
+    <section id="rooms">
+      <div class="section-head"><h2>Rooms &amp; roommates</h2><span class="tag">who's where</span></div>
+      <p class="lede">Here's who's in which room. If anything needs to change, sort it out with the house and let whoever's keeping track know.</p>
+
+      <div class="rooms" id="roomsGrid"></div>
+    </section>
+
+    <section id="travel">
+      <div class="section-head"><h2>Cars</h2><span class="tag">travel</span></div>
+
+      <h3 class="subhead">Coming In</h3>
+      <div class="carpools" id="carpoolList"></div>
+
+      <h3 class="subhead">Leaving</h3>
+      <p class="lede" style="margin-bottom:10px;">Same drivers &mdash; everything else TBD.</p>
+      <div class="carpools" id="returnCarpoolList"></div>
+
+      <h3 class="subhead">Everyone's flights</h3>
+
+      <h4 class="travel-subhead">Inbound</h4>
+      <div class="travel-list" id="inboundList"></div>
+
+      <h4 class="travel-subhead">Outbound</h4>
+      <div class="travel-list" id="outboundList"></div>
+    </section>
+
+    <section id="meals">
+      <div class="section-head"><h2>Meals</h2></div>
+      <div class="calendar">
+        <div class="day-card"><div class="day-date">FRI<b>9/18</b></div><div class="day-meals"><span class="meal-pill dash">B</span><span class="meal-pill dash">L</span><span class="meal-pill dash">D</span></div></div>
+        <div class="day-card"><div class="day-date">SAT<b>9/19</b></div><div class="day-meals"><span class="meal-pill">B &middot; Breakfast</span><span class="meal-pill highlight">L &middot; Tacos Los Oaxacos</span><span class="meal-pill">D &middot; Cajun night</span></div></div>
+        <div class="day-card"><div class="day-date">SUN<b>9/20</b></div><div class="day-meals"><span class="meal-pill">B &middot; Breakfast</span><span class="meal-pill highlight">L &middot; Pappy &amp; Harriet's</span><span class="meal-pill">D &middot; Pasta</span></div></div>
+        <div class="day-card"><div class="day-date">MON<b>9/21</b></div><div class="day-meals"><span class="meal-pill">B &middot; Breakfast</span><span class="meal-pill">L &middot; At home sandwiches</span><span class="meal-pill">D &middot; Grill night</span></div></div>
+        <div class="day-card"><div class="day-date">TUE<b>9/22</b></div><div class="day-meals"><span class="meal-pill">B &middot; Breakfast</span><span class="meal-pill highlight">L &middot; Sky High Pie</span><span class="meal-pill">D &middot; Mapo tofu &amp; broccoli</span></div></div>
+        <div class="day-card"><div class="day-date">WED<b>9/23</b></div><div class="day-meals"><span class="meal-pill">B &middot; Breakfast</span><span class="meal-pill">L &middot; At home sandwiches</span><span class="meal-pill">D &middot; Steak night</span></div></div>
+        <div class="day-card"><div class="day-date">THU<b>9/24</b></div><div class="day-meals"><span class="meal-pill">B &middot; leftovers</span><span class="meal-pill dash">L</span><span class="meal-pill dash">D</span></div></div>
+      </div>
+      <div class="calendar-key">
+        <span><i class="key-swatch out"></i>Eating out</span>
+        <span><i class="key-swatch home"></i>Home meal</span>
+      </div>
+
+      <h3 class="subhead">Eating out</h3>
+      <div class="rooms">
+        <div class="room">
+          <div class="room-top"><h4><a href="https://maps.app.goo.gl/Dmc3wZDbTpZ73J489" target="_blank" rel="noopener">Pappy &amp; Harriet's<svg class="link-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></h4></div>
+          <div class="room-subtitle">Sun 9/20 &middot; Lunch</div>
+          <div class="room-desc" style="margin-top:8px; color:var(--text);">Legendary BBQ saloon out in the desert &mdash; mesquite-grilled ribs and tri-tip, mac and cheese people can't stop raving about, and a genuine old-West, live-music vibe. Get the ribs.</div>
+        </div>
+        <div class="room">
+          <div class="room-top"><h4><a href="https://share.google/Kk0kOWFoBjS0EyZdu" target="_blank" rel="noopener">Sky High Pie<svg class="link-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></h4></div>
+          <div class="room-subtitle">Tue 9/22 &middot; Lunch</div>
+          <div class="room-desc" style="margin-top:8px; color:var(--text);">Sourdough pizza right outside the park entrance. The Diavola and Rise N' Shine pies get all the love, the tiramisu is a sleeper hit, and there's a soft-serve window for after. Depending how busy the day is, we can sit down there or just bring pies back to the house.</div>
+        </div>
+        <div class="room">
+          <div class="room-top"><h4><a href="https://maps.app.goo.gl/DL7w8o1cr1uw8ZNd6" target="_blank" rel="noopener">Tacos Los Oaxacos<svg class="link-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></h4></div>
+          <div class="room-subtitle">Sat 9/19 &middot; Lunch</div>
+          <div class="room-desc" style="margin-top:8px; color:var(--text);">Local taco spot in Joshua Tree &mdash; good timing since we'll probably be out exploring the park around then anyway.</div>
+        </div>
+      </div>
+
+      <h3 class="subhead">Cooking</h3>
+      <div style="display:flex; align-items:stretch; gap:10px; margin-bottom:14px;">
+        <div class="vert-label">Responsibilities</div>
+        <div class="plaque" style="flex:1; min-width:0; padding:4px 16px; background:transparent; border-style:dashed;">
+          <div class="cook-role"><b>Chef</b><span>Grocery list for the meal, leading the effort and assigning tasks at cook time</span></div>
+          <div class="cook-role"><b>Everyone</b><span>Pitch in on prepping, cooking, setting the table, washing dishes</span></div>
+        </div>
+      </div>
+      <div class="rooms">
+        <div class="room">
+          <div class="room-top"><h4>Cajun night</h4></div>
+          <div class="room-subtitle">Sat 9/19 &middot; Dinner</div>
+          <div class="room-desc" style="margin-top:8px;">Chef: Kevin Koh</div>
+          <div class="room-desc">Shrimp etouffee.</div>
+        </div>
+        <div class="room">
+          <div class="room-top"><h4>Pasta</h4></div>
+          <div class="room-subtitle">Sun 9/20 &middot; Dinner</div>
+          <div class="room-desc" style="margin-top:8px;">Chef: Kevin Koh</div>
+          <div class="room-desc">With tomato &amp; burrata salad, plus a spring salad.</div>
+        </div>
+        <div class="room">
+          <div class="room-top"><h4>At home sandwiches</h4></div>
+          <div class="room-subtitle">Mon 9/21 &amp; Wed 9/23 &middot; Lunch</div>
+          <div class="room-desc" style="margin-top:8px;">Build-your-own sandwich bar.</div>
+        </div>
+        <div class="room">
+          <div class="room-top"><h4>Grill night</h4></div>
+          <div class="room-subtitle">Mon 9/21 &middot; Dinner</div>
+          <div class="room-desc" style="margin-top:8px;">Chef: Jerry</div>
+          <div class="room-desc">Burgers, hot dogs, corn.</div>
+        </div>
+        <div class="room">
+          <div class="room-top"><h4>Mapo tofu &amp; broccoli</h4></div>
+          <div class="room-subtitle">Tue 9/22 &middot; Dinner</div>
+          <div class="room-desc" style="margin-top:8px;">Chef: Kevin Kuo</div>
+          <div class="room-desc">With microwavable rice.</div>
+        </div>
+        <div class="room">
+          <div class="room-top"><h4>Steak night</h4></div>
+          <div class="room-subtitle">Wed 9/23 &middot; Dinner</div>
+          <div class="room-desc" style="margin-top:8px;">Chef: Willie</div>
+          <div class="room-desc">With mashed potatoes, asparagus, corn.</div>
+        </div>
+        <div class="room">
+          <div class="room-top"><h4>Breakfast</h4></div>
+          <div class="room-subtitle">9/19, 9/20, 9/21, 9/22, 9/23</div>
+          <div class="room-desc" style="margin-top:8px;">Sourdough, eggs, brie, jam, fruit, yogurt, bagels &amp; cream cheese, cold brew.</div>
+        </div>
+        <div class="room">
+          <div class="room-top"><h4>Snacks</h4></div>
+          <div class="room-subtitle">All week</div>
+          <div class="room-desc" style="margin-top:8px;">Dino nuggets, baby carrots.</div>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="itinerary">
+      <div class="section-head"><h2>Itinerary</h2><span class="tag">day by day</span></div>
+      <p class="lede">Plans are loose and most of the time will be spent in the house &mdash; pickleball, hanging out by the pool, stargazing, board games, etc.</p>
+
+      <div class="itin-list">
+        <div class="itin-day">
+          <div class="itin-date">Sat 9/19</div>
+          <ul class="itin-steps">
+            <li><b>11:00 AM&ndash;2:00 PM</b><span>Hike &mdash; Barker Dam Loop (see Hiking Trail Details below)</span></li>
+            <li><b>2:30 PM</b><span>Lunch &mdash; Tacos Los Oaxacos</span></li>
+            <li><b>3:30&ndash;5:30 PM</b><span>Hang out at the house</span></li>
+            <li><b>5:45&ndash;7:00 PM</b><span>Cholla Cactus Garden at sunset (~6:45 PM) (see Viewpoint Details below)</span></li>
+            <li><b>7:30 PM</b><span>Dinner &mdash; Cajun night</span></li>
+            <li><b>9:00 PM</b><span>Stargazing</span></li>
+            <li><b>10:00 PM</b><span>Quiet hours &mdash; must be quiet to avoid fines</span></li>
+          </ul>
+        </div>
+        <div class="itin-day">
+          <div class="itin-date">Sun 9/20</div>
+          <ul class="itin-steps">
+            <li><b>10:00 AM&ndash;12:00 PM</b><span>Hike &mdash; Hidden Valley Nature Trail (easiest of the bunch) (see Hiking Trail Details below)</span></li>
+            <li><b>1:30 PM</b><span>Lunch &mdash; BBQ at Pappy &amp; Harriet's</span></li>
+            <li><b>2:30&ndash;5:30 PM</b><span>Food coma</span></li>
+            <li><b>7:30 PM</b><span>Dinner &mdash; pasta &amp; salad</span></li>
+            <li><b>9:00 PM</b><span>Game night</span></li>
+            <li><b>10:00 PM</b><span>Quiet hours &mdash; must be quiet to avoid fines</span></li>
+          </ul>
+        </div>
+        <div class="itin-day">
+          <div class="itin-date">Mon 9/21</div>
+          <ul class="itin-steps">
+            <li><b>8:00 AM</b><span>Coffee run &mdash; Joshua Tree Coffee Company</span></li>
+            <li><b>9:00 AM&ndash;5:00 PM</b><span>Working hours, Lunch &mdash; At home sandwiches</span></li>
+            <li><b>6:30 PM</b><span>Dinner &mdash; Grill night</span></li>
+            <li><b>9:00 PM</b><span>Stargazing</span></li>
+            <li><b>10:00 PM</b><span>Quiet hours &mdash; must be quiet to avoid fines</span></li>
+          </ul>
+        </div>
+        <div class="itin-day">
+          <div class="itin-date">Tue 9/22</div>
+          <ul class="itin-steps">
+            <li><b>7:00&ndash;9:00 AM</b><span><span class="itin-optional">(Optional)</span> Early hike for early risers (see Hiking Trail Details below)</span></li>
+            <li><b>9:00 AM&ndash;5:00 PM</b><span>Working hours, Lunch &mdash; Sky High Pie</span></li>
+            <li><b>5:15&ndash;6:45 PM</b><span>Keys View at sunset (see Viewpoint Details below)</span></li>
+            <li><b>7:15 PM</b><span>Dinner &mdash; Mapo tofu &amp; broccoli</span></li>
+            <li><b>9:30 PM</b><span>Stargazing</span></li>
+            <li><b>10:00 PM</b><span>Quiet hours &mdash; must be quiet to avoid fines</span></li>
+          </ul>
+        </div>
+        <div class="itin-day">
+          <div class="itin-date">Wed 9/23</div>
+          <ul class="itin-steps">
+            <li><b>7:00&ndash;9:00 AM</b><span><span class="itin-optional">(Optional)</span> Early hike for early risers (see Hiking Trail Details below)</span></li>
+            <li><b>9:00 AM&ndash;5:00 PM</b><span>Working hours, Lunch &mdash; At home sandwiches</span></li>
+            <li><b>6:30 PM</b><span>Dinner &mdash; Steak night</span></li>
+            <li><b>9:00 PM</b><span>Stargazing</span></li>
+            <li><b>10:00 PM</b><span>Quiet hours &mdash; must be quiet to avoid fines</span></li>
+          </ul>
+        </div>
+        <div class="itin-day">
+          <div class="itin-date">Thu 9/24</div>
+          <ul class="itin-steps">
+            <li><b>8:00 AM</b><span>Breakfast &mdash; leftovers</span></li>
+            <li><b>10:00 AM</b><span>Checkout</span></li>
+            <li><b>10:15 AM</b><span>Every carpool group on its own &mdash; figure out lunch and get to your airports or next destination accordingly.</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="subhead">Hiking Trail Details</h3>
+      <p class="lede">Mostly short loops, about an hour or under &mdash; Lost Horse Mine runs longer. Drive times are rough estimates from the house.</p>
+      <div class="stops">
+        <div class="stop">
+          <div class="num">01</div>
+          <div>
+            <h4>Hidden Valley Nature Trail</h4>
+            <div class="you-facts" style="margin-top:6px;">
+              <span class="you-fact">~1 mi</span>
+              <span class="you-fact">~45 min hike</span>
+              <span class="you-fact">~30 min drive</span>
+            </div>
+            <p style="margin-top:8px;">Easy loop through a boulder-ringed valley, good before it heats up. Sunday's scheduled hike.</p>
+          </div>
+        </div>
+        <div class="stop">
+          <div class="num">02</div>
+          <div>
+            <h4>Barker Dam Loop</h4>
+            <div class="you-facts" style="margin-top:6px;">
+              <span class="you-fact">1.1 mi</span>
+              <span class="you-fact">45&ndash;60 min hike</span>
+              <span class="you-fact">~30 min drive</span>
+            </div>
+            <p style="margin-top:8px;">Easy loop through the boulders past a historic dam. Saturday's scheduled hike.</p>
+          </div>
+        </div>
+        <div class="stop">
+          <div class="num">03</div>
+          <div>
+            <h4>Skull Rock Trail</h4>
+            <div class="you-facts" style="margin-top:6px;">
+              <span class="you-fact">1.7 mi</span>
+              <span class="you-fact">~1 hr hike</span>
+              <span class="you-fact">~35 min drive</span>
+            </div>
+            <p style="margin-top:8px;">Easy loop that swings by the park's namesake rock formation.</p>
+          </div>
+        </div>
+        <div class="stop">
+          <div class="num">04</div>
+          <div>
+            <h4>Arch Rock Trail</h4>
+            <div class="you-facts" style="margin-top:6px;">
+              <span class="you-fact">1.8 mi</span>
+              <span class="you-fact">~1 hr hike</span>
+              <span class="you-fact">~40 min drive</span>
+            </div>
+            <p style="margin-top:8px;">Easy walk out to a natural rock arch, with some scrambling if you want it.</p>
+          </div>
+        </div>
+        <div class="stop">
+          <div class="num">05</div>
+          <div>
+            <h4>Lost Horse Mine Trail</h4>
+            <div class="you-facts" style="margin-top:6px;">
+              <span class="you-fact">4 mi out-and-back</span>
+              <span class="you-fact">~2 hr hike</span>
+              <span class="you-fact">~30 min drive</span>
+            </div>
+            <p style="margin-top:8px;">Moderate uphill hike to the ruins of one of the park's most productive gold mines &mdash; longer and more of a workout than the others, with good views along the way.</p>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="subhead">Viewpoint Details</h3>
+      <p class="lede">No real hiking &mdash; just short walks from the parking area. Best at sunset. Drive times are rough estimates from the house.</p>
+      <div class="stops">
+        <div class="stop">
+          <div class="num">01</div>
+          <div>
+            <h4>Cholla Cactus Garden</h4>
+            <div class="you-facts" style="margin-top:6px;">
+              <span class="you-fact">~0.25 mi loop</span>
+              <span class="you-fact">~15 min walk</span>
+              <span class="you-fact">~55 min drive</span>
+            </div>
+            <p style="margin-top:8px;">Short, flat, self-guided loop through a dense field of backlit teddy-bear cholla &mdash; glows gold at sunset. Watch your step (and kids/pets) around the spines.</p>
+          </div>
+        </div>
+        <div class="stop">
+          <div class="num">02</div>
+          <div>
+            <h4>Keys View</h4>
+            <div class="you-facts" style="margin-top:6px;">
+              <span class="you-fact">steps from parking</span>
+              <span class="you-fact">no hike required</span>
+              <span class="you-fact">~30 min drive</span>
+            </div>
+            <p style="margin-top:8px;">Paved overlook at 5,185 ft with panoramic views across the Coachella Valley to the Salton Sea, plus the San Andreas Fault. Can get windy and cool &mdash; bring a layer.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="links">
+    <div class="links">
+      <a href="https://www.airbnb.com/rooms/1665383794764971406" target="_blank" rel="noopener">Airbnb listing</a>
+      <a href="https://docs.google.com/spreadsheets/d/1dCvGx05uWvQX2XkJUJj27wnsPzfpBKVYNx4sBRJyC1A/edit?gid=0#gid=0" target="_blank" rel="noopener">Trip spreadsheet</a>
+    </div>
+    <div class="credit">made for the crew &middot; sept 2026</div>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  var ROSTER = ["Haijia","David","Chelsea","May","Kevin Kuo","Kevin Koh","Anna","Jeanie","Jason","Jerry","Willie","Ayesha","Grayson"];
+  var ROOMS = [
+    {id:"suite-1", label:"Suite 1", desc:"1 king, private bath", occupants:["Haijia","David","Chelsea"], note:"David flies out Sep 20 &mdash; Chelsea takes over the room that night."},
+    {id:"suite-2", label:"Suite 2", desc:"1 queen, private bath", occupants:["May","Kevin Kuo"]},
+    {id:"king", label:"King Room", desc:"1 king bed", occupants:["Kevin Koh"]},
+    {id:"two-full", label:"Two Full Beds", desc:"2 full beds", occupants:["Anna","Jeanie","Jason"]},
+    {id:"bunk", label:"Bunk Room", desc:"4 beds", occupants:["Jerry","Willie","Ayesha"]},
+    {id:"sofa", label:"Sleeper Sofa", desc:"living room pull-out", occupants:["Grayson"]},
+  ];
+  var ROOM_LABEL = {};
+  var ROOM_OF = {};
+  ROOMS.forEach(function(r){
+    ROOM_LABEL[r.id] = r.label;
+    r.occupants.forEach(function(name){ ROOM_OF[name] = r.id; });
+  });
+
+  // From the trip spreadsheet's "Answer These Questions" tab, corrected
+  // where the group has since confirmed actual carpool plans.
+  var TRAVEL_INFO = {
+    "May":        { driving:"No",              flyIn:"No",       flyOut:"No", note:"Riding with Kevin Kuo's carpool from Burbank." },
+    "Kevin Kuo":  { driving:"Yes",              flyIn:"No",       flyOut:"No", note:"Driving from Burbank &mdash; picking up Grayson &amp; Ayesha at PSP." },
+    "Haijia":     { driving:"Yes",              flyIn:"Kind of",  flyOut:"Kind of", airport:"LAX", note:"Landing at LAX with Kevin Koh &amp; Willie &mdash; Car 2." },
+    "David":      { driving:"Yes",              flyIn:"Kind of",  flyOut:"Kind of", airport:"PSP", note:"Picked up from PSP &mdash; Car 2." },
+    "Kevin Koh":  { driving:"Yes",              flyIn:"Yes",      flyOut:"Yes",      airport:"LAX", note:"Driving the rental &mdash; Car 2 with Haijia, David, Willie &amp; Jerry." },
+    "Anna":       { driving:"Yes, if I have to", flyIn:"Yes",     flyOut:"No (heading to San Diego)", airport:"LAX", time:"6:30pm", date:"9/18", note:"Driving &mdash; Car 3 with Jeanie &amp; Jason." },
+    "Grayson":    { driving:"Yes",              flyIn:"Yes",      flyOut:"Yes",      airport:"PSP", time:"9:00pm", date:"9/18", outAirport:"PSP", outTime:"2:00pm", outDate:"9/24", note:"Picked up by Kevin Kuo's carpool." },
+    "Willie":     { driving:"Yes",              flyIn:"Yes",      flyOut:"Yes",      airport:"LAX", outAirport:"LAX", outTime:"10:30pm", outDate:"9/24", note:"Landing at LAX with Kevin Koh &amp; Haijia &mdash; Car 2." },
+    "Jerry":      { driving:"Yes",              flyIn:"Not sure", flyOut:"Not sure", airport:"LAX", time:"evening", date:"9/17", note:"Picked up in the LA area &mdash; Car 2." },
+    "Ayesha":     { airport:"PSP", time:"9:00pm", date:"9/18", outAirport:"PSP", outTime:"2:00pm", outDate:"9/24", note:"Picked up by Kevin Kuo's carpool." },
+    "Jeanie":     { airport:"LAX", flyOut:"No (driving to San Diego)", note:"Landing at LAX with Anna &amp; Jason &mdash; Car 3." },
+    "Chelsea":    { note:"Car 4 &mdash; pickup or Uber, TBD." },
+    "Jason":      { airport:"LAX", flyOut:"No (driving to San Diego)", note:"Landing at LAX with Anna &amp; Jeanie &mdash; Car 3." }
+  };
+
+  var CARPOOLS = [
+    {
+      label:"Car 1",
+      driver:"Kevin Kuo",
+      car:"Personal car",
+      passengers:["May","Grayson","Ayesha"],
+      plan:[
+        "May and Kevin leave from Burbank.",
+        "Pick up Grayson and Ayesha from Palm Springs Airport after their 9pm arrival, on the way to the Airbnb."
+      ]
+    },
+    {
+      label:"Car 2",
+      driver:"Kevin Koh",
+      car:"Rental",
+      passengers:["Haijia","David","Willie","Jerry"],
+      plan:[
+        "Haijia, Willie, and Kevin land at LAX on the same flight.",
+        "Jerry is picked up in the LA area.",
+        "David is picked up from Palm Springs Airport on the way to the Airbnb."
+      ]
+    },
+    {
+      label:"Car 3",
+      driver:"Anna",
+      passengers:["Jeanie","Jason"],
+      plan:[
+        "Anna, Jeanie, and Jason land at LAX together.",
+        "They leave together at the end of the trip too."
+      ]
+    },
+    {
+      label:"Car 4",
+      driver:"TBD",
+      car:"TBD",
+      passengers:["Chelsea"],
+      plan:[
+        "Someone will either drive to pick her up on Sunday, or she can Uber if necessary."
+      ]
+    }
+  ];
+
+  var RETURN_CARPOOLS = [
+    {label:"Car 1", driver:"Kevin Kuo", car:"Personal car", passengers:["May"], plan:["May and Kevin drive back to Burbank."]},
+    {label:"Car 2", driver:"Kevin Koh", car:"TBD", passengers:["TBD"], plan:[]},
+    {label:"Car 3", driver:"Anna", passengers:["Jeanie","Jason"], plan:["Anna, Jeanie, and Jason drive down to San Diego."]},
+    {label:"Car 4", driver:"Uber", car:"Uber", passengers:["David"], plan:["David leaves around 1pm on Sunday."]}
+  ];
+
+  function findCar(groups, name){
+    for (var i = 0; i < groups.length; i++) {
+      var g = groups[i];
+      if (g.driver === name || g.passengers.indexOf(name) !== -1) return g;
+    }
+    return null;
+  }
+
+  function carLine(group, name){
+    if (!group) return "TBD";
+    var role = group.driver === name ? " (driving)" : "";
+    var bits = ["Driver: " + group.driver];
+    if (group.car) bits.push("Car: " + group.car);
+    bits.push("Passengers: " + group.passengers.join(", "));
+    return group.label + role + " &mdash; " + bits.join(" &middot; ");
+  }
+
+  var nameGrid = document.getElementById("nameGrid");
+  var roomsGrid = document.getElementById("roomsGrid");
+  var inboundList = document.getElementById("inboundList");
+  var outboundList = document.getElementById("outboundList");
+  var carpoolList = document.getElementById("carpoolList");
+  var returnCarpoolList = document.getElementById("returnCarpoolList");
+  var whoamiHint = document.getElementById("whoamiHint");
+  var youPanel = document.getElementById("youPanel");
+
+  var me = null;
+  try { me = localStorage.getItem("jt-whoami"); } catch(e) {}
+
+  function renderYouPanel(){
+    if (!me) { youPanel.hidden = true; return; }
+    youPanel.hidden = false;
+
+    var myRoomId = ROOM_OF[me];
+    var roomValue = myRoomId ? ROOM_LABEL[myRoomId] : "No room on file yet";
+    var carInValue = carLine(findCar(CARPOOLS, me), me);
+    var carOutValue = carLine(findCar(RETURN_CARPOOLS, me), me);
+
+    var fields =
+      "<div class='carpool-fields'>" +
+      "<div class='carpool-field'><span class='carpool-field-label'>Room</span>" + roomValue + "</div>" +
+      "<div class='carpool-field'><span class='carpool-field-label'>Car &middot; Coming In</span>" + carInValue + "</div>" +
+      "<div class='carpool-field'><span class='carpool-field-label'>Car &middot; Leaving</span>" + carOutValue + "</div>" +
+      "</div>";
+
+    youPanel.innerHTML =
+      "<h3>Hey " + me + "</h3>" +
+      fields;
+  }
+
+  ROSTER.forEach(function(name){
+    var b = document.createElement("button");
+    b.className = "name-btn";
+    b.type = "button";
+    b.textContent = name;
+    b.setAttribute("aria-pressed", String(name === me));
+    b.addEventListener("click", function(){
+      me = name;
+      try { localStorage.setItem("jt-whoami", name); } catch(e) {}
+      Array.prototype.forEach.call(nameGrid.children, function(el){
+        el.setAttribute("aria-pressed", String(el.textContent === me));
+      });
+      whoamiHint.textContent = "You're " + me + ".";
+      renderYouPanel();
+      renderRooms();
+    });
+    nameGrid.appendChild(b);
+  });
+  if (me) { whoamiHint.textContent = "You're " + me + "."; }
+
+  function renderRooms(){
+    roomsGrid.innerHTML = "";
+    ROOMS.forEach(function(room){
+      var isMine = me && ROOM_OF[me] === room.id;
+      var card = document.createElement("div");
+      card.className = "room" + (isMine ? " mine" : "");
+
+      var top = document.createElement("div");
+      top.className = "room-top";
+      top.innerHTML = "<h4>" + room.label + "</h4>";
+      card.appendChild(top);
+
+      var desc = document.createElement("div");
+      desc.className = "room-desc";
+      desc.textContent = room.desc;
+      card.appendChild(desc);
+
+      if (room.note) {
+        var noteDiv = document.createElement("div");
+        noteDiv.className = "room-note-inline";
+        noteDiv.innerHTML = room.note;
+        card.appendChild(noteDiv);
+      }
+
+      var occDiv = document.createElement("div");
+      occDiv.className = "occupants";
+      room.occupants.forEach(function(n){
+        var chip = document.createElement("span");
+        chip.className = "occ-chip";
+        chip.textContent = n;
+        occDiv.appendChild(chip);
+      });
+      card.appendChild(occDiv);
+
+      roomsGrid.appendChild(card);
+    });
+  }
+
+  function renderInbound(){
+    inboundList.innerHTML = "";
+    ROSTER.forEach(function(name){
+      var info = TRAVEL_INFO[name] || {};
+      var row = document.createElement("div");
+      row.className = "travel-row";
+
+      var nameEl = document.createElement("div");
+      nameEl.className = "travel-name";
+      nameEl.textContent = name;
+      row.appendChild(nameEl);
+
+      var hasArrival = info.airport && info.time && info.date;
+
+      if (hasArrival) {
+        var arrivalEl = document.createElement("span");
+        arrivalEl.className = "travel-arrival mono";
+        arrivalEl.textContent = info.airport + " · " + info.time + " · " + info.date;
+        row.appendChild(arrivalEl);
+      } else {
+        var noteEl = document.createElement("span");
+        noteEl.className = "travel-note";
+        var flyInNo = info.flyIn === "No";
+        noteEl.textContent = flyInNo ? "Driving in — no flight" : "No flight info yet";
+        row.appendChild(noteEl);
+        row.className += flyInNo ? " no-data" : " no-data missing";
+      }
+
+      inboundList.appendChild(row);
+    });
+  }
+
+  function renderOutbound(){
+    outboundList.innerHTML = "";
+    ROSTER.forEach(function(name){
+      var info = TRAVEL_INFO[name] || {};
+      var row = document.createElement("div");
+      row.className = "travel-row";
+
+      var nameEl = document.createElement("div");
+      nameEl.className = "travel-name";
+      nameEl.textContent = name;
+      row.appendChild(nameEl);
+
+      var hasDeparture = info.outAirport && info.outTime && info.outDate;
+
+      if (hasDeparture) {
+        var depEl = document.createElement("span");
+        depEl.className = "travel-arrival mono";
+        depEl.textContent = info.outAirport + " · " + info.outTime + " · " + info.outDate;
+        row.appendChild(depEl);
+      } else {
+        var noteEl = document.createElement("span");
+        noteEl.className = "travel-note";
+        var flyOutNo = info.flyOut && info.flyOut.toLowerCase().indexOf("no") === 0;
+        noteEl.textContent = flyOutNo ? "Driving out — no flight" : "No flight info yet";
+        row.appendChild(noteEl);
+        row.className += flyOutNo ? " no-data" : " no-data missing";
+      }
+
+      outboundList.appendChild(row);
+    });
+  }
+
+  function renderCarpools(groups, container){
+    container.innerHTML = "";
+    groups.forEach(function(group){
+      var card = document.createElement("div");
+      card.className = "carpool-card";
+
+      var label = document.createElement("div");
+      label.className = "carpool-label";
+      label.textContent = group.label;
+      card.appendChild(label);
+
+      var fields = document.createElement("div");
+      fields.className = "carpool-fields";
+      fields.innerHTML =
+        "<div class='carpool-field'><span class='carpool-field-label'>Driver</span>" + group.driver + "</div>" +
+        (group.car ? "<div class='carpool-field'><span class='carpool-field-label'>Car</span>" + group.car + "</div>" : "") +
+        "<div class='carpool-field'><span class='carpool-field-label'>Passengers</span>" + group.passengers.join(", ") + "</div>";
+      card.appendChild(fields);
+
+      if (group.plan.length) {
+        var plan = document.createElement("ul");
+        plan.className = "carpool-plan";
+        group.plan.forEach(function(item){
+          var li = document.createElement("li");
+          li.textContent = item;
+          plan.appendChild(li);
+        });
+        card.appendChild(plan);
+      }
+
+      container.appendChild(card);
+    });
+  }
+
+  renderRooms();
+  renderYouPanel();
+  renderCarpools(CARPOOLS, carpoolList);
+  renderCarpools(RETURN_CARPOOLS, returnCarpoolList);
+  renderInbound();
+  renderOutbound();
+})();
+</script>
+</body>
+</html>
