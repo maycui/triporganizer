@@ -8,6 +8,16 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/style.css" />
+<style>
+  .kind-icon{width:20px; height:20px; display:flex; align-items:center; justify-content:center;}
+  .kind-icon.hotel{color:var(--accent-2);}
+  .kind-icon.flight{color:var(--accent-ink);}
+  .kind-key{display:flex; gap:16px; margin:-6px 0 16px; font-size:.78rem; color:var(--text-muted);}
+  .kind-key span{display:inline-flex; align-items:center; gap:6px;}
+  .kind-key-icon{width:10px; height:10px; border-radius:2px; display:inline-block;}
+  .kind-key-icon.hotel{background:var(--accent-2);}
+  .kind-key-icon.flight{background:var(--accent-ink);}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -24,6 +34,56 @@
   </header>
 
   <section class="hero">
+    <svg class="hero-art" viewBox="0 0 640 260" role="img" aria-label="A dashed flight path arcing over a night skyline of five cities">
+      <defs>
+        <linearGradient id="asiaSky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="var(--accent-ink)"/>
+          <stop offset="55%" stop-color="var(--accent)"/>
+          <stop offset="100%" stop-color="var(--surface-2)"/>
+        </linearGradient>
+      </defs>
+      <rect width="640" height="260" fill="url(#asiaSky)"/>
+      <g fill="var(--bg)" opacity="0.85">
+        <circle cx="60" cy="38" r="2"/>
+        <circle cx="150" cy="68" r="1.6"/>
+        <circle cx="250" cy="28" r="2"/>
+        <circle cx="400" cy="50" r="1.6"/>
+        <circle cx="500" cy="24" r="2"/>
+        <circle cx="580" cy="58" r="1.6"/>
+      </g>
+      <path d="M50 165 Q 320 55 590 165" fill="none" stroke="var(--bg)" stroke-width="2" stroke-dasharray="6 8" opacity="0.9"/>
+      <g transform="translate(320,110) rotate(8)" fill="var(--bg)">
+        <path d="M-11 2 L11 -6 L5 2 L11 10 Z"/>
+      </g>
+      <path d="M0 210 L640 210 L640 260 L0 260 Z" fill="var(--surface-2)" opacity="0.9"/>
+      <path d="M0 232 L640 232 L640 260 L0 260 Z" fill="var(--bg)"/>
+      <g fill="var(--text)">
+        <rect x="18" y="178" width="20" height="54" rx="1"/>
+        <rect x="46" y="196" width="16" height="36" rx="1"/>
+        <rect x="100" y="188" width="22" height="44" rx="1"/>
+        <rect x="150" y="202" width="14" height="30" rx="1"/>
+        <rect x="190" y="170" width="18" height="62" rx="1"/>
+        <rect x="240" y="194" width="20" height="38" rx="1"/>
+        <rect x="300" y="180" width="16" height="52" rx="1"/>
+        <rect x="340" y="200" width="22" height="32" rx="1"/>
+        <rect x="390" y="186" width="18" height="46" rx="1"/>
+        <rect x="430" y="164" width="22" height="68" rx="1"/>
+        <rect x="470" y="198" width="16" height="34" rx="1"/>
+        <rect x="510" y="182" width="20" height="50" rx="1"/>
+        <rect x="550" y="204" width="16" height="28" rx="1"/>
+        <rect x="590" y="190" width="22" height="42" rx="1"/>
+      </g>
+      <g fill="var(--accent-ink)" opacity="0.8">
+        <rect x="24" y="190" width="4" height="4"/>
+        <rect x="106" y="200" width="4" height="4"/>
+        <rect x="196" y="186" width="4" height="4"/>
+        <rect x="346" y="212" width="4" height="4"/>
+        <rect x="436" y="180" width="4" height="4"/>
+        <rect x="516" y="196" width="4" height="4"/>
+        <rect x="596" y="204" width="4" height="4"/>
+      </g>
+    </svg>
+
     <div class="eyebrow">upcoming</div>
     <h1>Taipei &rarr; Seoul</h1>
     <div class="hero-meta">
@@ -34,11 +94,16 @@
 
   <section id="itinerary">
     <div class="section-head"><h2>Itinerary</h2><span class="tag">stays &amp; flights</span></div>
-    <p class="lede">Just the stays and flights, in order &mdash; no costs or points here.</p>
+    <p class="lede">Grouped by city, in order &mdash; no costs or points here.</p>
+    <div class="kind-key">
+      <span><span class="kind-key-icon hotel"></span> Hotel</span>
+      <span><span class="kind-key-icon flight"></span> Flight</span>
+    </div>
 
+    <h3 class="subhead">Taipei</h3>
     <div class="stops">
       <div class="stop">
-        <div class="num">01</div>
+        <div class="kind-icon hotel" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
         <div>
           <h4>Episode Taipei</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -49,7 +114,7 @@
         </div>
       </div>
       <div class="stop">
-        <div class="num">02</div>
+        <div class="kind-icon hotel" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
         <div>
           <h4>Taipei Airbnb</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -59,8 +124,12 @@
           <p style="margin-top:8px;">Address TBD &mdash; private Airbnb listing.</p>
         </div>
       </div>
+    </div>
+
+    <h3 class="subhead">Kaohsiung</h3>
+    <div class="stops">
       <div class="stop">
-        <div class="num">03</div>
+        <div class="kind-icon hotel" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
         <div>
           <h4>Kaohsiung Airbnb</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -71,7 +140,7 @@
         </div>
       </div>
       <div class="stop">
-        <div class="num">04</div>
+        <div class="kind-icon flight" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></div>
         <div>
           <h4>Flight &mdash; Kaohsiung &rarr; Kuala Lumpur</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -80,8 +149,12 @@
           <p style="margin-top:8px;">Airline and time not booked yet.</p>
         </div>
       </div>
+    </div>
+
+    <h3 class="subhead">Kuala Lumpur</h3>
+    <div class="stops">
       <div class="stop">
-        <div class="num">05</div>
+        <div class="kind-icon hotel" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
         <div>
           <h4>Park Hyatt Kuala Lumpur</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -92,7 +165,7 @@
         </div>
       </div>
       <div class="stop">
-        <div class="num">06</div>
+        <div class="kind-icon flight" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></div>
         <div>
           <h4>Flight &mdash; Kuala Lumpur &rarr; Singapore</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -101,8 +174,12 @@
           <p style="margin-top:8px;">Airline and time not booked yet.</p>
         </div>
       </div>
+    </div>
+
+    <h3 class="subhead">Singapore</h3>
+    <div class="stops">
       <div class="stop">
-        <div class="num">07</div>
+        <div class="kind-icon hotel" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
         <div>
           <h4>InterContinental Singapore Robertson Quay</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -114,7 +191,7 @@
         </div>
       </div>
       <div class="stop">
-        <div class="num">08</div>
+        <div class="kind-icon flight" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></div>
         <div>
           <h4>Flight &mdash; Singapore &rarr; Seoul</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -124,8 +201,12 @@
           <p style="margin-top:8px;">Airline and time not booked yet.</p>
         </div>
       </div>
+    </div>
+
+    <h3 class="subhead">Seoul</h3>
+    <div class="stops">
       <div class="stop">
-        <div class="num">09</div>
+        <div class="kind-icon hotel" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
         <div>
           <h4>Mondrian Seoul Itaewon</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -137,7 +218,7 @@
         </div>
       </div>
       <div class="stop">
-        <div class="num">10</div>
+        <div class="kind-icon flight" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></div>
         <div>
           <h4>Flight &mdash; Seoul &rarr; New York</h4>
           <div class="you-facts" style="margin-top:6px;">
