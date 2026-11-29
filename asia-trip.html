@@ -13,12 +13,14 @@
   .kind-icon.hotel{color:var(--accent-2);}
   .kind-icon.flight{color:var(--accent-ink);}
   .kind-icon.train{color:var(--accent);}
+  .kind-icon.daytrip{color:var(--text-muted);}
   .kind-key{display:flex; gap:16px; margin:-6px 0 16px; font-size:.78rem; color:var(--text-muted);}
   .kind-key span{display:inline-flex; align-items:center; gap:6px;}
   .kind-key-icon{width:10px; height:10px; border-radius:2px; display:inline-block;}
   .kind-key-icon.hotel{background:var(--accent-2);}
   .kind-key-icon.flight{background:var(--accent-ink);}
   .kind-key-icon.train{background:var(--accent);}
+  .kind-key-icon.daytrip{background:var(--text-muted);}
 </style>
 </head>
 <body>
@@ -142,6 +144,7 @@
       <span><span class="kind-key-icon hotel"></span> Hotel</span>
       <span><span class="kind-key-icon flight"></span> Flight</span>
       <span><span class="kind-key-icon train"></span> Train</span>
+      <span><span class="kind-key-icon daytrip"></span> Day trip</span>
     </div>
 
     <h3 class="subhead">Taipei</h3>
@@ -191,6 +194,18 @@
             <span class="you-fact">3 nights</span>
           </div>
           <p style="margin-top:8px;">Address TBD &mdash; private Airbnb listing.</p>
+        </div>
+      </div>
+      <div class="stop">
+        <div class="kind-icon daytrip" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/></svg></div>
+        <div>
+          <h4>Day trip &mdash; Tainan</h4>
+          <div class="you-facts" style="margin-top:6px;">
+            <span class="you-fact">Jan 2&ndash;5 window</span>
+            <span class="you-fact">quarter day</span>
+            <span class="you-fact">~30 min each way by train</span>
+          </div>
+          <p style="margin-top:8px;">Short out-and-back from Kaohsiung. Exact day TBD.</p>
         </div>
       </div>
     </div>
