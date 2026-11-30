@@ -14,6 +14,14 @@
   .kind-icon.flight{color:var(--accent-ink);}
   .kind-icon.train{color:var(--accent);}
   .kind-icon.daytrip{color:var(--text-muted);}
+  .flight-route{display:flex; align-items:flex-start; gap:10px; margin-top:10px;}
+  .flight-endpoint{text-align:center; flex:none;}
+  .flight-code{font-family:"Space Mono", monospace; font-weight:700; font-size:1rem; color:var(--accent-ink);}
+  .flight-time{font-family:"Space Mono", monospace; font-size:.72rem; color:var(--text-muted); margin-top:2px;}
+  .flight-mid{flex:1; text-align:center; padding-top:2px; min-width:40px;}
+  .flight-dur{font-size:.68rem; color:var(--text-muted); margin-bottom:4px;}
+  .flight-line{height:1px; background:var(--line); position:relative;}
+  .flight-line::after{content:""; position:absolute; right:-1px; top:-3px; width:0; height:0; border:3px solid transparent; border-left-color:var(--line);}
   .kind-key{display:flex; gap:16px; margin:-6px 0 16px; font-size:.78rem; color:var(--text-muted);}
   .kind-key span{display:inline-flex; align-items:center; gap:6px;}
   .kind-key-icon{width:10px; height:10px; border-radius:2px; display:inline-block;}
@@ -219,7 +227,11 @@
             <span class="you-fact">Jan 5</span>
             <span class="you-fact">AirAsia AK171</span>
           </div>
-          <p style="margin-top:8px;">Scheduled departure 5:00 PM, arrival 9:25 PM.</p>
+          <div class="flight-route">
+            <div class="flight-endpoint"><div class="flight-code">KHH</div><div class="flight-time">5:30 PM</div></div>
+            <div class="flight-mid"><div class="flight-dur">4h 25m</div><div class="flight-line"></div></div>
+            <div class="flight-endpoint"><div class="flight-code">KUL</div><div class="flight-time">9:55 PM</div></div>
+          </div>
         </div>
       </div>
       <div class="stop">
@@ -245,7 +257,11 @@
             <span class="you-fact">Jan 8</span>
             <span class="you-fact">AirAsia AK717</span>
           </div>
-          <p style="margin-top:8px;">Scheduled departure 4:40 PM, arrival 6:00 PM.</p>
+          <div class="flight-route">
+            <div class="flight-endpoint"><div class="flight-code">KUL</div><div class="flight-time">4:40 PM</div></div>
+            <div class="flight-mid"><div class="flight-dur">1h 20m</div><div class="flight-line"></div></div>
+            <div class="flight-endpoint"><div class="flight-code">SIN</div><div class="flight-time">6:00 PM</div></div>
+          </div>
         </div>
       </div>
       <div class="stop">
@@ -272,7 +288,12 @@
             <span class="you-fact">overnight</span>
             <span class="you-fact">Singapore Airlines SQ600</span>
           </div>
-          <p style="margin-top:8px;">Scheduled departure 8:30 AM, arrival 3:40 PM &mdash; a day flight, not overnight as originally booked. Worth checking which day you're actually on.</p>
+          <div class="flight-route">
+            <div class="flight-endpoint"><div class="flight-code">SIN</div><div class="flight-time">8:30 AM</div></div>
+            <div class="flight-mid"><div class="flight-dur">6h 10m</div><div class="flight-line"></div></div>
+            <div class="flight-endpoint"><div class="flight-code">ICN</div><div class="flight-time">3:40 PM</div></div>
+          </div>
+          <p style="margin-top:8px;">A day flight, not overnight as originally booked &mdash; worth checking which day you're actually on.</p>
         </div>
       </div>
       <div class="stop">
@@ -300,7 +321,12 @@
             <span class="you-fact">United UA286</span>
             <span class="you-fact">2 travelers</span>
           </div>
-          <p style="margin-top:8px;">Scheduled departure 6:30 PM, landing 6:10 PM the same day in Newark (time zone difference).</p>
+          <div class="flight-route">
+            <div class="flight-endpoint"><div class="flight-code">ICN</div><div class="flight-time">6:30 PM</div></div>
+            <div class="flight-mid"><div class="flight-dur">13h 40m</div><div class="flight-line"></div></div>
+            <div class="flight-endpoint"><div class="flight-code">EWR</div><div class="flight-time">6:10 PM</div></div>
+          </div>
+          <p style="margin-top:8px;">Lands the same calendar day in Newark &mdash; time zones, not a short flight.</p>
         </div>
       </div>
     </div>
