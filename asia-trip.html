@@ -9,12 +9,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/style.css" />
 <style>
-  .kind-icon{width:20px; height:20px; display:flex; align-items:center; justify-content:center;}
-  .kind-icon.hotel{color:var(--accent-2);}
-  .kind-icon.flight{color:var(--accent-ink);}
-  .kind-icon.train{color:var(--accent);}
-  .kind-icon.daytrip{color:var(--text-muted);}
-  .kind-icon.experience{color:color-mix(in srgb, var(--accent) 55%, var(--accent-2) 45%);}
+  .kind-icon{width:20px; height:20px; display:flex; align-items:center; justify-content:center; color:var(--kind-color);}
+  .stop.stop-hotel{--kind-color:var(--accent-2);}
+  .stop.stop-transport{--kind-color:var(--accent-ink);}
+  .stop.stop-experience{--kind-color:color-mix(in srgb, var(--accent) 55%, var(--accent-2) 45%);}
+  .stop{border-left:4px solid var(--kind-color); background:color-mix(in srgb, var(--kind-color) 9%, var(--surface));}
   .flight-route{display:flex; align-items:flex-start; gap:10px; margin-top:10px;}
   .flight-endpoint{text-align:center; flex:none;}
   .flight-code{font-family:"Space Mono", monospace; font-weight:700; font-size:1rem; color:var(--accent-ink);}
@@ -27,9 +26,7 @@
   .kind-key span{display:inline-flex; align-items:center; gap:6px;}
   .kind-key-icon{width:10px; height:10px; border-radius:2px; display:inline-block;}
   .kind-key-icon.hotel{background:var(--accent-2);}
-  .kind-key-icon.flight{background:var(--accent-ink);}
-  .kind-key-icon.train{background:var(--accent);}
-  .kind-key-icon.daytrip{background:var(--text-muted);}
+  .kind-key-icon.transport{background:var(--accent-ink);}
   .kind-key-icon.experience{background:color-mix(in srgb, var(--accent) 55%, var(--accent-2) 45%);}
 </style>
 </head>
@@ -152,16 +149,14 @@
     <p class="lede">Grouped by city, in order &mdash; no costs or points here.</p>
     <div class="kind-key">
       <span><span class="kind-key-icon hotel"></span> Hotel</span>
-      <span><span class="kind-key-icon flight"></span> Flight</span>
-      <span><span class="kind-key-icon train"></span> Train</span>
-      <span><span class="kind-key-icon daytrip"></span> Day trip</span>
+      <span><span class="kind-key-icon transport"></span> Transportation</span>
       <span><span class="kind-key-icon experience"></span> Experience</span>
     </div>
 
     <h3 class="subhead">Taipei</h3>
     <div class="stops">
-      <div class="stop">
-        <div class="kind-icon hotel" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
+      <div class="stop stop-hotel">
+        <div class="kind-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
         <div>
           <h4>Episode Taipei</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -171,19 +166,19 @@
           <p style="margin-top:8px;">No. 219-2, Section 1, Fuxing South Road, Daan District, Taipei, Taiwan 106.</p>
         </div>
       </div>
-      <div class="stop">
-        <div class="kind-icon experience" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16"/><path d="M4 4l8 11 8-11"/><path d="M12 15v6"/><path d="M8 21h8"/></svg></div>
+      <div class="stop stop-experience">
+        <div class="kind-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16"/><path d="M4 4l8 11 8-11"/><path d="M12 15v6"/><path d="M8 21h8"/></svg></div>
         <div>
           <h4>C&Eacute; LA VI Taipei &mdash; New Year's Eve</h4>
           <div class="you-facts" style="margin-top:6px;">
             <span class="you-fact">Dec 31</span>
             <span class="you-fact">9:00 PM&ndash;3:00 AM</span>
           </div>
-          <p style="margin-top:8px;">48th floor of Breeze Nanshan, facing Taipei 101 &mdash; rooftop NYE party with fireworks views.</p>
+          <p style="margin-top:8px;">48F, Breeze Nanshan, 17 Songzhi Road, Xinyi District, Taipei 11001.</p>
         </div>
       </div>
-      <div class="stop">
-        <div class="kind-icon hotel" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
+      <div class="stop stop-hotel">
+        <div class="kind-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
         <div>
           <h4>Taipei Airbnb</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -197,8 +192,8 @@
 
     <h3 class="subhead">Kaohsiung</h3>
     <div class="stops">
-      <div class="stop">
-        <div class="kind-icon train" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="13" rx="2"/><path d="M4 11h16"/><path d="M8 16l-2 3"/><path d="M16 16l2 3"/><circle cx="8" cy="19" r="1"/><circle cx="16" cy="19" r="1"/></svg></div>
+      <div class="stop stop-transport">
+        <div class="kind-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="13" rx="2"/><path d="M4 11h16"/><path d="M8 16l-2 3"/><path d="M16 16l2 3"/><circle cx="8" cy="19" r="1"/><circle cx="16" cy="19" r="1"/></svg></div>
         <div>
           <h4>Taipei &rarr; Kaohsiung</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -207,8 +202,8 @@
           <p style="margin-top:8px;">Train. Price TBD.</p>
         </div>
       </div>
-      <div class="stop">
-        <div class="kind-icon hotel" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
+      <div class="stop stop-hotel">
+        <div class="kind-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
         <div>
           <h4>Kaohsiung Airbnb</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -218,8 +213,8 @@
           <p style="margin-top:8px;">Address TBD &mdash; private Airbnb listing.</p>
         </div>
       </div>
-      <div class="stop">
-        <div class="kind-icon daytrip" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/></svg></div>
+      <div class="stop stop-experience">
+        <div class="kind-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/></svg></div>
         <div>
           <h4>Day trip &mdash; Tainan</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -233,8 +228,8 @@
 
     <h3 class="subhead">Kuala Lumpur</h3>
     <div class="stops">
-      <div class="stop">
-        <div class="kind-icon flight" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></div>
+      <div class="stop stop-transport">
+        <div class="kind-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></div>
         <div>
           <h4>Kaohsiung &rarr; Kuala Lumpur</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -248,8 +243,8 @@
           </div>
         </div>
       </div>
-      <div class="stop">
-        <div class="kind-icon hotel" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
+      <div class="stop stop-hotel">
+        <div class="kind-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
         <div>
           <h4>Park Hyatt Kuala Lumpur</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -263,8 +258,8 @@
 
     <h3 class="subhead">Singapore</h3>
     <div class="stops">
-      <div class="stop">
-        <div class="kind-icon flight" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></div>
+      <div class="stop stop-transport">
+        <div class="kind-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></div>
         <div>
           <h4>Kuala Lumpur &rarr; Singapore</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -278,8 +273,8 @@
           </div>
         </div>
       </div>
-      <div class="stop">
-        <div class="kind-icon hotel" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
+      <div class="stop stop-hotel">
+        <div class="kind-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
         <div>
           <h4>InterContinental Singapore Robertson Quay</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -293,8 +288,8 @@
 
     <h3 class="subhead">Seoul</h3>
     <div class="stops">
-      <div class="stop">
-        <div class="kind-icon flight" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></div>
+      <div class="stop stop-transport">
+        <div class="kind-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></div>
         <div>
           <h4>Singapore &rarr; Seoul</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -308,8 +303,8 @@
           </div>
         </div>
       </div>
-      <div class="stop">
-        <div class="kind-icon hotel" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
+      <div class="stop stop-hotel">
+        <div class="kind-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7"/><path d="M2 17h20"/><path d="M6 11V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v4"/></svg></div>
         <div>
           <h4>Mondrian Seoul Itaewon</h4>
           <div class="you-facts" style="margin-top:6px;">
@@ -324,8 +319,8 @@
 
     <h3 class="subhead">New York</h3>
     <div class="stops">
-      <div class="stop">
-        <div class="kind-icon flight" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></div>
+      <div class="stop stop-transport">
+        <div class="kind-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></div>
         <div>
           <h4>Seoul &rarr; New York</h4>
           <div class="you-facts" style="margin-top:6px;">
