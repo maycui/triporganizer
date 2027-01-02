@@ -9,7 +9,19 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/style.css" />
 </head>
-<body>
+<body class="pw-locked">
+<script>try{if(localStorage.getItem('tripsUnlocked')==='1'){document.body.classList.remove('pw-locked');}}catch(e){}</script>
+<div class="pw-gate" id="pwGate">
+  <div class="pw-gate-box">
+    <h2>Private trip page</h2>
+    <p>Enter the password to continue.</p>
+    <form id="pwForm">
+      <input type="password" id="pwInput" placeholder="Password" autocomplete="off" />
+      <button type="submit" class="btn" style="width:100%;">Unlock</button>
+      <div class="pw-error" id="pwError">Wrong password, try again.</div>
+    </form>
+  </div>
+</div>
 <div class="wrap">
 
   <header class="top">
@@ -702,6 +714,23 @@
   renderCarpools(RETURN_CARPOOLS, returnCarpoolList);
   renderInbound();
   renderOutbound();
+})();
+</script>
+<script>
+(function(){
+  var PW = "letsgo2027";
+  var form = document.getElementById('pwForm');
+  if (!form) return;
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('pwInput').value;
+    if (val === PW) {
+      try { localStorage.setItem('tripsUnlocked', '1'); } catch(err) {}
+      document.body.classList.remove('pw-locked');
+    } else {
+      document.getElementById('pwError').classList.add('show');
+    }
+  });
 })();
 </script>
 </body>
